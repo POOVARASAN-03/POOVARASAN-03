@@ -1,19 +1,23 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7DB2C&background=FFFFFF00&width=435&lines=Hi+there%2C+I'm+Poovarasan+%F0%9F%91%8B)](https://git.io/typing-svg)
 
-🎓 **Final Year B.E. Computer Science Engineering (AI & ML)** @ Easwari Engineering College  
-💡 Passionate about **Machine Learning, Artificial Intelligence, and Web Development**  
-🚀 Constantly exploring new technologies and solving real-world problems through code  
+💻 **Software Engineer | Java Backend Developer | SAP Commerce Cloud Developer**
+
+🚀 Working on **Java Backend Development, SAP Commerce Cloud (Hybris), REST APIs, and Microservices**  
+💡 Passionate about building scalable applications, exploring emerging technologies, and solving real-world engineering challenges
 
 ---
 
 ## 👨‍💻 About Me  
 
-- 🌟 Strong foundation in **Java, Python, and Full-Stack Development**  
-- 🔍 Interested in solving **DSA problems** and continuously improving problem-solving skills  
-- 🤖 Actively working on **Machine Learning & AI-based projects** with real-world applications  
-- 🌱 Currently learning and building projects using **MERN stack & Spring Boot**  
-- 📚 Enthusiastic about **cloud technologies, security, and scalable web apps**  
-- ✨ Goal: To become an **AI/ML Specialist** and **Full-Stack Developer**  
+- 💼 Currently working as a **Software Engineer**, contributing to backend development and enterprise application solutions.
+- ☕ Experienced in **Java, Spring Framework, and REST API development**.
+- 🛒 Working with **SAP Commerce Cloud (Hybris)** and enterprise e-commerce solutions.
+- 🔧 Interested in designing scalable backend systems and exploring **Microservices Architecture**.
+- 🤖 Exploring **Generative AI, Agentic AI, and AI-powered application development**.
+- 🧠 Continuously strengthening my skills in **Data Structures & Algorithms, System Design, and Software Engineering**.
+- ☁️ Interested in cloud technologies, application security, and modern development practices.
+
+✨ **Focused on building reliable backend solutions while continuously exploring the evolving world of software engineering and AI.** 
 
 ---
 
