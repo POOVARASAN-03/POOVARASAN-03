@@ -11,7 +11,7 @@
 
 - 💼 Currently working as a **Software Engineer**, contributing to backend development and enterprise application solutions.
 - ☕ Experienced in **Java, Spring Framework, and REST API development**.
-- 🛒 Working with **SAP Commerce Cloud ** and enterprise e-commerce solutions.
+- 🛒 Working with **SAP Commerce Cloud** and enterprise e-commerce solutions.
 - 🔧 Interested in designing scalable backend systems and exploring **Microservices Architecture**.
 - 🤖 Exploring **Generative AI, Agentic AI, and AI-powered application development**.
 - 🧠 Continuously strengthening my skills in **Data Structures & Algorithms, System Design, and Software Engineering**.
